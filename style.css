@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.8)),
+    url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1974&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.15);
+
+  padding: 35px;
+  border-radius: 28px;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.4);
+
+  color: white;
+
+  animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+
+  background: linear-gradient(90deg, #ffcc70, #ff8177);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  margin-bottom: 10px;
+}
+
+.container p {
+  text-align: center;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.8);
+}
+
+input,
+select {
+  width: 100%;
+  padding: 14px 16px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 14px;
+
+  background: rgba(255,255,255,0.1);
+
+  color: white;
+  font-size: 15px;
+
+  transition: 0.3s ease;
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+input:focus,
+select:focus {
+  background: rgba(255,255,255,0.15);
+
+  border: 1px solid #ffb347;
+
+  transform: scale(1.02);
+}
+
+select option {
+  color: black;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+
+  border: none;
+  border-radius: 16px;
+
+  background: linear-gradient(135deg, #ff9966, #ff5e62);
+
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  margin-top: 10px;
+}
+
+button:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 20px rgba(255, 94, 98, 0.4);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px;
+    border-radius: 22px;
+  }
+
+  .container h1 {
+    font-size: 2rem;
+  }
+
+  input,
+  select,
+  button {
+    font-size: 14px;
+  }
+}

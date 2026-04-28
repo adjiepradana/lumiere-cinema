@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Cinema</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icon -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🎬 Lumière Cinema</h1>
+        <p>Pesan tiket bioskop favoritmu sekarang </p>
+
+        <!-- Nama -->
+        <div class="form-group">
+            <label for="nama">
+                <i class="fa-solid fa-user"></i>
+                Nama Lengkap
+            </label>
+
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama lengkap">
+        </div>
+
+        <!-- Umur -->
+        <div class="form-group">
+            <label for="umur">
+                <i class="fa-solid fa-cake-candles"></i>
+                Umur
+            </label>
+
+            <input
+                type="number"
+                id="umur"
+                placeholder="Masukkan umur">
+        </div>
+
+        <!-- Jenis Film -->
+        <div class="form-group">
+            <label for="jenisFilm">
+                <i class="fa-solid fa-film"></i>
+                Jenis Studio
+            </label>
+
+            <select id="jenisFilm">
+                <option value="">Pilih Studio</option>
+                <option value="regular">🎞️ Regular</option>
+                <option value="imax">🔥 IMAX</option>
+                <option value="4dx">🚀 4DX</option>
+            </select>
+        </div>
+
+        <!-- Tanggal -->
+        <div class="form-group">
+            <label for="tanggal">
+                <i class="fa-solid fa-calendar-days"></i>
+                Tanggal Booking
+            </label>
+
+            <input
+                type="date"
+                id="tanggal">
+        </div>
+
+        <!-- Jumlah Tiket -->
+        <div class="form-group">
+            <label for="jumlahTiket">
+                <i class="fa-solid fa-ticket"></i>
+                Jumlah Tiket
+            </label>
+
+            <input
+                type="number"
+                id="jumlahTiket"
+                placeholder="Masukkan jumlah tiket">
+        </div>
+
+        <!-- Membership -->
+        <div class="form-group">
+            <label for="membership">
+                <i class="fa-solid fa-crown"></i>
+                Membership
+            </label>
+
+            <select id="membership">
+                <option value="">Pilih Membership</option>
+                <option value="member">👑 Member</option>
+                <option value="nonMember">🙂 Non Member</option>
+            </select>
+        </div>
+
+        <!-- Button -->
+        <button onclick="handleBayar()">
+            <i class="fa-solid fa-wallet"></i>
+            Total Bayar
+        </button>
+
+    </div>
+
+    <!-- Sweet Alert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
